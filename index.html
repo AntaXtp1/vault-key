@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaultKey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'bg-primary': '#1a1a2e',
+                        'surface': '#16213e',
+                        'card': '#222c4a',
+                        'accent': '#d4a574',
+                        'muted': '#8a8a9a',
+                        'primary': '#e8e8e8',
+                        'danger': '#c45c5c',
+                        'success': '#5c9e8a',
+                        'border': '#2d385a',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bg-primary text-primary min-h-screen">
+    <div id="app">
+        <!-- App loads here -->
+        <div class="min-h-screen flex items-center justify-center">
+            <div class="text-center text-muted">
+                <div class="animate-pulse">
+                    <i data-lucide="loader" class="w-8 h-8 mx-auto mb-2"></i>
+                </div>
+                <p>Loading...</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
